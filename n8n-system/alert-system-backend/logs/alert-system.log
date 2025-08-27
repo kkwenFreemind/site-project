@@ -71403,3 +71403,2430 @@ Identify and stop the process that's listening on port 8080 or configure this ap
             ar1_0.sort_order
 2025-08-21 17:05:14 [http-nio-8080-exec-7] WARN  c.a.service.DynamicPermissionService - 用戶 5 無權限訪問: GET /admin/login-logs
 2025-08-21 17:05:14 [http-nio-8080-exec-7] WARN  c.a.security.DynamicPermissionFilter - 用戶訪問被拒絕: GET /admin/login-logs
+2025-08-21 21:20:44 [restartedMain] INFO  c.a.AlertSystemBackendApplication - Starting AlertSystemBackendApplication using Java 17.0.11 with PID 28984 (D:\myCredit\side-project\n8n-system\alert-system-backend\target\classes started by kkwen in D:\myCredit\side-project\n8n-system\alert-system-backend)
+2025-08-21 21:20:44 [restartedMain] DEBUG c.a.AlertSystemBackendApplication - Running with Spring Boot v3.2.0, Spring v6.1.1
+2025-08-21 21:20:44 [restartedMain] INFO  c.a.AlertSystemBackendApplication - No active profile set, falling back to 1 default profile: "default"
+2025-08-21 21:20:44 [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-08-21 21:20:44 [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-08-21 21:20:45 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2025-08-21 21:20:45 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-08-21 21:20:45 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 82 ms. Found 6 JPA repository interfaces.
+2025-08-21 21:20:45 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2025-08-21 21:20:45 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2025-08-21 21:20:45 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.alertsystem.repository.ApiResourceRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-08-21 21:20:45 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.alertsystem.repository.LoginLogRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-08-21 21:20:45 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.alertsystem.repository.MenuRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-08-21 21:20:45 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.alertsystem.repository.RoleApiPermissionRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-08-21 21:20:45 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.alertsystem.repository.RoleRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-08-21 21:20:45 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.alertsystem.repository.UserRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-08-21 21:20:45 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 10 ms. Found 0 Redis repository interfaces.
+2025-08-21 21:20:45 [restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-08-21 21:20:45 [restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-08-21 21:20:45 [restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.16]
+2025-08-21 21:20:45 [restartedMain] INFO  o.a.c.c.C.[.[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2025-08-21 21:20:45 [restartedMain] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 845 ms
+2025-08-21 21:20:45 [restartedMain] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-08-21 21:20:45 [restartedMain] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.3.1.Final
+2025-08-21 21:20:45 [restartedMain] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2025-08-21 21:20:45 [restartedMain] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-08-21 21:20:45 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-08-21 21:20:45 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@3b3a5358
+2025-08-21 21:20:45 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-08-21 21:20:45 [restartedMain] WARN  org.hibernate.orm.deprecation - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-08-21 21:20:46 [restartedMain] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-08-21 21:20:46 [restartedMain] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-08-21 21:20:46 [restartedMain] INFO  o.s.d.j.r.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-08-21 21:20:47 [restartedMain] DEBUG c.a.security.JwtAuthenticationFilter - Filter 'jwtAuthenticationFilter' configured for use
+2025-08-21 21:20:47 [restartedMain] DEBUG c.a.security.DynamicPermissionFilter - Filter 'dynamicPermissionFilter' configured for use
+2025-08-21 21:20:47 [restartedMain] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-08-21 21:20:47 [restartedMain] INFO  o.s.s.web.DefaultSecurityFilterChain - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@6f8f9742, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@56633970, org.springframework.security.web.context.SecurityContextHolderFilter@7592b807, org.springframework.security.web.header.HeaderWriterFilter@4c47ee7f, org.springframework.web.filter.CorsFilter@67e42c20, org.springframework.security.web.authentication.logout.LogoutFilter@1151dd3d, com.alertsystem.security.JwtAuthenticationFilter@6d02dfb1, com.alertsystem.security.DynamicPermissionFilter@6c0796c5, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@3a30741, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@74113761, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@288bce0e, org.springframework.security.web.session.SessionManagementFilter@436da71d, org.springframework.security.web.access.ExceptionTranslationFilter@9c75cfb, org.springframework.security.web.access.intercept.AuthorizationFilter@3f20deb5]
+2025-08-21 21:20:47 [restartedMain] INFO  o.s.b.d.a.OptionalLiveReloadServer - LiveReload server is running on port 35729
+2025-08-21 21:20:47 [restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/api'
+2025-08-21 21:20:47 [restartedMain] INFO  c.a.AlertSystemBackendApplication - Started AlertSystemBackendApplication in 2.999 seconds (process running for 3.232)
+2025-08-21 21:21:32 [http-nio-8080-exec-1] INFO  o.a.c.c.C.[.[localhost].[/api] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-08-21 21:21:32 [http-nio-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-08-21 21:21:32 [http-nio-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2025-08-21 21:21:32 [http-nio-8080-exec-1] DEBUG o.s.security.web.FilterChainProxy - Securing POST /auth/login
+2025-08-21 21:21:33 [http-nio-8080-exec-1] DEBUG c.a.security.JwtAuthenticationFilter - Authorization header: null
+2025-08-21 21:21:33 [http-nio-8080-exec-1] DEBUG c.a.security.JwtAuthenticationFilter - No valid Bearer token found in Authorization header
+2025-08-21 21:21:33 [http-nio-8080-exec-1] DEBUG c.a.security.DynamicPermissionFilter - 動態權限檢查: POST /auth/login
+2025-08-21 21:21:33 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - 
+    /* <criteria> */ select
+        ar1_0.id,
+        ar1_0.api_description,
+        ar1_0.api_name,
+        ar1_0.api_path,
+        ar1_0.created_at,
+        ar1_0.created_by,
+        ar1_0.http_method,
+        ar1_0.is_enabled,
+        ar1_0.is_public,
+        ar1_0.module_name,
+        ar1_0.sort_order,
+        ar1_0.updated_at,
+        ar1_0.updated_by 
+    from
+        api_resources ar1_0 
+    where
+        ar1_0.is_public 
+        and ar1_0.is_enabled
+2025-08-21 21:21:33 [http-nio-8080-exec-1] DEBUG c.a.security.DynamicPermissionFilter - 公開API，允許訪問: POST /auth/login
+2025-08-21 21:21:33 [http-nio-8080-exec-1] DEBUG o.s.s.w.a.AnonymousAuthenticationFilter - Set SecurityContextHolder to anonymous SecurityContext
+2025-08-21 21:21:33 [http-nio-8080-exec-1] WARN  o.s.w.s.h.HandlerMappingIntrospector - Cache miss for REQUEST dispatch to '/api/auth/login' (previous null). Performing MatchableHandlerMapping lookup. This is logged once only at WARN level, and every time at TRACE.
+2025-08-21 21:21:33 [http-nio-8080-exec-1] DEBUG o.s.security.web.FilterChainProxy - Secured POST /auth/login
+2025-08-21 21:21:33 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        u 
+    FROM
+        User u 
+    JOIN
+        
+    FETCH
+        u.roles 
+    WHERE
+        u.username = :username */ select
+            u1_0.id,
+            u1_0.created_at,
+            u1_0.email,
+            u1_0.full_name,
+            u1_0.password_hash,
+            r1_0.user_id,
+            r1_1.id,
+            r1_1.created_at,
+            r1_1.description,
+            r1_1.name,
+            r1_1.updated_at,
+            u1_0.status,
+            u1_0.updated_at,
+            u1_0.username 
+        from
+            users u1_0 
+        join
+            (user_roles r1_0 
+        join
+            roles r1_1 
+                on r1_1.id=r1_0.role_id) 
+            on u1_0.id=r1_0.user_id 
+        where
+            u1_0.username=?
+2025-08-21 21:21:33 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        DISTINCT m.permission 
+    FROM
+        Menu m 
+    JOIN
+        m.roles r 
+    JOIN
+        r.users u 
+    WHERE
+        u.id = :userId 
+        AND m.permission IS NOT NULL 
+        AND m.permission <> '' */ select
+            distinct m1_0.permission 
+        from
+            menus m1_0 
+        join
+            (role_menus r1_0 
+        join
+            roles r1_1 
+                on r1_1.id=r1_0.role_id) 
+            on m1_0.id=r1_0.menu_id 
+        join
+            user_roles u1_0 
+                on r1_1.id=u1_0.role_id 
+        where
+            u1_0.user_id=? 
+            and m1_0.permission is not null 
+            and m1_0.permission!=''
+2025-08-21 21:21:33 [http-nio-8080-exec-1] DEBUG o.s.s.a.d.DaoAuthenticationProvider - Authenticated user
+2025-08-21 21:21:33 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        u 
+    FROM
+        User u 
+    JOIN
+        
+    FETCH
+        u.roles 
+    WHERE
+        u.username = :username */ select
+            u1_0.id,
+            u1_0.created_at,
+            u1_0.email,
+            u1_0.full_name,
+            u1_0.password_hash,
+            r1_0.user_id,
+            r1_1.id,
+            r1_1.created_at,
+            r1_1.description,
+            r1_1.name,
+            r1_1.updated_at,
+            u1_0.status,
+            u1_0.updated_at,
+            u1_0.username 
+        from
+            users u1_0 
+        join
+            (user_roles r1_0 
+        join
+            roles r1_1 
+                on r1_1.id=r1_0.role_id) 
+            on u1_0.id=r1_0.user_id 
+        where
+            u1_0.username=?
+2025-08-21 21:21:33 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - 
+    /* insert for
+        com.alertsystem.entity.LoginLog */insert 
+    into
+        login_logs (ip_address, login_time, status, user_id, user_agent) 
+    values
+        (?, ?, ?, ?, ?)
+2025-08-21 21:21:34 [http-nio-8080-exec-6] DEBUG o.s.security.web.FilterChainProxy - Securing GET /auth/profile
+2025-08-21 21:21:34 [http-nio-8080-exec-6] DEBUG c.a.security.JwtAuthenticationFilter - Authorization header: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImlhdCI6MTc1NTc4MjQ5MywiZXhwIjoxNzU1ODY4ODkzfQ.26m0oj_mAAmf4hpPR5bpREqtz3-7BmU-FiGKcJMXmCKw5Hqoz76AbxloN_cccVjl9aV_L4ya4OygR37qxOST8Q
+2025-08-21 21:21:34 [http-nio-8080-exec-6] DEBUG c.a.security.JwtAuthenticationFilter - Extracted JWT: eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImlhdCI6MTc1NTc4MjQ5MywiZXhwIjoxNzU1ODY4ODkzfQ.26m0oj_mAAmf4hpPR5bpREqtz3-7BmU-FiGKcJMXmCKw5Hqoz76AbxloN_cccVjl9aV_L4ya4OygR37qxOST8Q
+2025-08-21 21:21:34 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        u 
+    FROM
+        User u 
+    JOIN
+        
+    FETCH
+        u.roles 
+    WHERE
+        u.username = :username */ select
+            u1_0.id,
+            u1_0.created_at,
+            u1_0.email,
+            u1_0.full_name,
+            u1_0.password_hash,
+            r1_0.user_id,
+            r1_1.id,
+            r1_1.created_at,
+            r1_1.description,
+            r1_1.name,
+            r1_1.updated_at,
+            u1_0.status,
+            u1_0.updated_at,
+            u1_0.username 
+        from
+            users u1_0 
+        join
+            (user_roles r1_0 
+        join
+            roles r1_1 
+                on r1_1.id=r1_0.role_id) 
+            on u1_0.id=r1_0.user_id 
+        where
+            u1_0.username=?
+2025-08-21 21:21:34 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        DISTINCT m.permission 
+    FROM
+        Menu m 
+    JOIN
+        m.roles r 
+    JOIN
+        r.users u 
+    WHERE
+        u.id = :userId 
+        AND m.permission IS NOT NULL 
+        AND m.permission <> '' */ select
+            distinct m1_0.permission 
+        from
+            menus m1_0 
+        join
+            (role_menus r1_0 
+        join
+            roles r1_1 
+                on r1_1.id=r1_0.role_id) 
+            on m1_0.id=r1_0.menu_id 
+        join
+            user_roles u1_0 
+                on r1_1.id=u1_0.role_id 
+        where
+            u1_0.user_id=? 
+            and m1_0.permission is not null 
+            and m1_0.permission!=''
+2025-08-21 21:21:34 [http-nio-8080-exec-6] DEBUG c.a.security.DynamicPermissionFilter - 動態權限檢查: GET /auth/profile
+2025-08-21 21:21:34 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    /* <criteria> */ select
+        ar1_0.id,
+        ar1_0.api_description,
+        ar1_0.api_name,
+        ar1_0.api_path,
+        ar1_0.created_at,
+        ar1_0.created_by,
+        ar1_0.http_method,
+        ar1_0.is_enabled,
+        ar1_0.is_public,
+        ar1_0.module_name,
+        ar1_0.sort_order,
+        ar1_0.updated_at,
+        ar1_0.updated_by 
+    from
+        api_resources ar1_0 
+    where
+        ar1_0.is_public 
+        and ar1_0.is_enabled
+2025-08-21 21:21:34 [http-nio-8080-exec-6] DEBUG c.a.service.DynamicPermissionService - 檢查權限: GET /auth/profile
+2025-08-21 21:21:34 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    /* <criteria> */ select
+        ar1_0.id,
+        ar1_0.api_description,
+        ar1_0.api_name,
+        ar1_0.api_path,
+        ar1_0.created_at,
+        ar1_0.created_by,
+        ar1_0.http_method,
+        ar1_0.is_enabled,
+        ar1_0.is_public,
+        ar1_0.module_name,
+        ar1_0.sort_order,
+        ar1_0.updated_at,
+        ar1_0.updated_by 
+    from
+        api_resources ar1_0 
+    where
+        ar1_0.is_public 
+        and ar1_0.is_enabled
+2025-08-21 21:21:34 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        DISTINCT ar 
+    FROM
+        ApiResource ar 
+    JOIN
+        RoleApiPermission rap 
+            ON ar.id = rap.apiResourceId 
+    JOIN
+        User u 
+            ON u.id = :userId 
+    JOIN
+        u.roles r 
+            ON r.id = rap.roleId 
+    WHERE
+        ar.isEnabled = true 
+    ORDER BY
+        ar.sortOrder */ select
+            distinct ar1_0.id,
+            ar1_0.api_description,
+            ar1_0.api_name,
+            ar1_0.api_path,
+            ar1_0.created_at,
+            ar1_0.created_by,
+            ar1_0.http_method,
+            ar1_0.is_enabled,
+            ar1_0.is_public,
+            ar1_0.module_name,
+            ar1_0.sort_order,
+            ar1_0.updated_at,
+            ar1_0.updated_by 
+        from
+            api_resources ar1_0 
+        join
+            role_api_permissions rap1_0 
+                on ar1_0.id=rap1_0.api_resource_id 
+        join
+            users u1_0 
+                on u1_0.id=? 
+        join
+            user_roles r1_0 
+                on u1_0.id=r1_0.user_id 
+                and r1_0.role_id=rap1_0.role_id 
+        where
+            ar1_0.is_enabled=true 
+        order by
+            ar1_0.sort_order
+2025-08-21 21:21:34 [http-nio-8080-exec-6] DEBUG c.a.service.DynamicPermissionService - 用戶 5 有權限訪問: GET /auth/profile
+2025-08-21 21:21:34 [http-nio-8080-exec-6] DEBUG c.a.security.DynamicPermissionFilter - 權限檢查通過: GET /auth/profile
+2025-08-21 21:21:34 [http-nio-8080-exec-6] DEBUG o.s.security.web.FilterChainProxy - Secured GET /auth/profile
+2025-08-21 21:21:34 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        u 
+    FROM
+        User u 
+    JOIN
+        
+    FETCH
+        u.roles 
+    WHERE
+        u.username = :username */ select
+            u1_0.id,
+            u1_0.created_at,
+            u1_0.email,
+            u1_0.full_name,
+            u1_0.password_hash,
+            r1_0.user_id,
+            r1_1.id,
+            r1_1.created_at,
+            r1_1.description,
+            r1_1.name,
+            r1_1.updated_at,
+            u1_0.status,
+            u1_0.updated_at,
+            u1_0.username 
+        from
+            users u1_0 
+        join
+            (user_roles r1_0 
+        join
+            roles r1_1 
+                on r1_1.id=r1_0.role_id) 
+            on u1_0.id=r1_0.user_id 
+        where
+            u1_0.username=?
+2025-08-21 21:21:51 [http-nio-8080-exec-3] DEBUG o.s.security.web.FilterChainProxy - Securing GET /auth/profile
+2025-08-21 21:21:51 [http-nio-8080-exec-4] DEBUG o.s.security.web.FilterChainProxy - Securing GET /auth/profile
+2025-08-21 21:21:51 [http-nio-8080-exec-3] DEBUG c.a.security.JwtAuthenticationFilter - Authorization header: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImlhdCI6MTc1NTc4MjQ5MywiZXhwIjoxNzU1ODY4ODkzfQ.26m0oj_mAAmf4hpPR5bpREqtz3-7BmU-FiGKcJMXmCKw5Hqoz76AbxloN_cccVjl9aV_L4ya4OygR37qxOST8Q
+2025-08-21 21:21:51 [http-nio-8080-exec-4] DEBUG c.a.security.JwtAuthenticationFilter - Authorization header: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImlhdCI6MTc1NTc4MjQ5MywiZXhwIjoxNzU1ODY4ODkzfQ.26m0oj_mAAmf4hpPR5bpREqtz3-7BmU-FiGKcJMXmCKw5Hqoz76AbxloN_cccVjl9aV_L4ya4OygR37qxOST8Q
+2025-08-21 21:21:51 [http-nio-8080-exec-3] DEBUG c.a.security.JwtAuthenticationFilter - Extracted JWT: eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImlhdCI6MTc1NTc4MjQ5MywiZXhwIjoxNzU1ODY4ODkzfQ.26m0oj_mAAmf4hpPR5bpREqtz3-7BmU-FiGKcJMXmCKw5Hqoz76AbxloN_cccVjl9aV_L4ya4OygR37qxOST8Q
+2025-08-21 21:21:51 [http-nio-8080-exec-4] DEBUG c.a.security.JwtAuthenticationFilter - Extracted JWT: eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImlhdCI6MTc1NTc4MjQ5MywiZXhwIjoxNzU1ODY4ODkzfQ.26m0oj_mAAmf4hpPR5bpREqtz3-7BmU-FiGKcJMXmCKw5Hqoz76AbxloN_cccVjl9aV_L4ya4OygR37qxOST8Q
+2025-08-21 21:21:51 [http-nio-8080-exec-5] DEBUG o.s.security.web.FilterChainProxy - Securing GET /auth/profile
+2025-08-21 21:21:51 [http-nio-8080-exec-5] DEBUG c.a.security.JwtAuthenticationFilter - Authorization header: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImlhdCI6MTc1NTc4MjQ5MywiZXhwIjoxNzU1ODY4ODkzfQ.26m0oj_mAAmf4hpPR5bpREqtz3-7BmU-FiGKcJMXmCKw5Hqoz76AbxloN_cccVjl9aV_L4ya4OygR37qxOST8Q
+2025-08-21 21:21:51 [http-nio-8080-exec-5] DEBUG c.a.security.JwtAuthenticationFilter - Extracted JWT: eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImlhdCI6MTc1NTc4MjQ5MywiZXhwIjoxNzU1ODY4ODkzfQ.26m0oj_mAAmf4hpPR5bpREqtz3-7BmU-FiGKcJMXmCKw5Hqoz76AbxloN_cccVjl9aV_L4ya4OygR37qxOST8Q
+2025-08-21 21:21:51 [http-nio-8080-exec-3] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        u 
+    FROM
+        User u 
+    JOIN
+        
+    FETCH
+        u.roles 
+    WHERE
+        u.username = :username */ select
+            u1_0.id,
+            u1_0.created_at,
+            u1_0.email,
+            u1_0.full_name,
+            u1_0.password_hash,
+            r1_0.user_id,
+            r1_1.id,
+            r1_1.created_at,
+            r1_1.description,
+            r1_1.name,
+            r1_1.updated_at,
+            u1_0.status,
+            u1_0.updated_at,
+            u1_0.username 
+        from
+            users u1_0 
+        join
+            (user_roles r1_0 
+        join
+            roles r1_1 
+                on r1_1.id=r1_0.role_id) 
+            on u1_0.id=r1_0.user_id 
+        where
+            u1_0.username=?
+2025-08-21 21:21:51 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        u 
+    FROM
+        User u 
+    JOIN
+        
+    FETCH
+        u.roles 
+    WHERE
+        u.username = :username */ select
+            u1_0.id,
+            u1_0.created_at,
+            u1_0.email,
+            u1_0.full_name,
+            u1_0.password_hash,
+            r1_0.user_id,
+            r1_1.id,
+            r1_1.created_at,
+            r1_1.description,
+            r1_1.name,
+            r1_1.updated_at,
+            u1_0.status,
+            u1_0.updated_at,
+            u1_0.username 
+        from
+            users u1_0 
+        join
+            (user_roles r1_0 
+        join
+            roles r1_1 
+                on r1_1.id=r1_0.role_id) 
+            on u1_0.id=r1_0.user_id 
+        where
+            u1_0.username=?
+2025-08-21 21:21:51 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        u 
+    FROM
+        User u 
+    JOIN
+        
+    FETCH
+        u.roles 
+    WHERE
+        u.username = :username */ select
+            u1_0.id,
+            u1_0.created_at,
+            u1_0.email,
+            u1_0.full_name,
+            u1_0.password_hash,
+            r1_0.user_id,
+            r1_1.id,
+            r1_1.created_at,
+            r1_1.description,
+            r1_1.name,
+            r1_1.updated_at,
+            u1_0.status,
+            u1_0.updated_at,
+            u1_0.username 
+        from
+            users u1_0 
+        join
+            (user_roles r1_0 
+        join
+            roles r1_1 
+                on r1_1.id=r1_0.role_id) 
+            on u1_0.id=r1_0.user_id 
+        where
+            u1_0.username=?
+2025-08-21 21:21:51 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        DISTINCT m.permission 
+    FROM
+        Menu m 
+    JOIN
+        m.roles r 
+    JOIN
+        r.users u 
+    WHERE
+        u.id = :userId 
+        AND m.permission IS NOT NULL 
+        AND m.permission <> '' */ select
+            distinct m1_0.permission 
+        from
+            menus m1_0 
+        join
+            (role_menus r1_0 
+        join
+            roles r1_1 
+                on r1_1.id=r1_0.role_id) 
+            on m1_0.id=r1_0.menu_id 
+        join
+            user_roles u1_0 
+                on r1_1.id=u1_0.role_id 
+        where
+            u1_0.user_id=? 
+            and m1_0.permission is not null 
+            and m1_0.permission!=''
+2025-08-21 21:21:51 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        DISTINCT m.permission 
+    FROM
+        Menu m 
+    JOIN
+        m.roles r 
+    JOIN
+        r.users u 
+    WHERE
+        u.id = :userId 
+        AND m.permission IS NOT NULL 
+        AND m.permission <> '' */ select
+            distinct m1_0.permission 
+        from
+            menus m1_0 
+        join
+            (role_menus r1_0 
+        join
+            roles r1_1 
+                on r1_1.id=r1_0.role_id) 
+            on m1_0.id=r1_0.menu_id 
+        join
+            user_roles u1_0 
+                on r1_1.id=u1_0.role_id 
+        where
+            u1_0.user_id=? 
+            and m1_0.permission is not null 
+            and m1_0.permission!=''
+2025-08-21 21:21:51 [http-nio-8080-exec-3] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        DISTINCT m.permission 
+    FROM
+        Menu m 
+    JOIN
+        m.roles r 
+    JOIN
+        r.users u 
+    WHERE
+        u.id = :userId 
+        AND m.permission IS NOT NULL 
+        AND m.permission <> '' */ select
+            distinct m1_0.permission 
+        from
+            menus m1_0 
+        join
+            (role_menus r1_0 
+        join
+            roles r1_1 
+                on r1_1.id=r1_0.role_id) 
+            on m1_0.id=r1_0.menu_id 
+        join
+            user_roles u1_0 
+                on r1_1.id=u1_0.role_id 
+        where
+            u1_0.user_id=? 
+            and m1_0.permission is not null 
+            and m1_0.permission!=''
+2025-08-21 21:21:51 [http-nio-8080-exec-3] DEBUG c.a.security.DynamicPermissionFilter - 動態權限檢查: GET /auth/profile
+2025-08-21 21:21:51 [http-nio-8080-exec-5] DEBUG c.a.security.DynamicPermissionFilter - 動態權限檢查: GET /auth/profile
+2025-08-21 21:21:51 [http-nio-8080-exec-4] DEBUG c.a.security.DynamicPermissionFilter - 動態權限檢查: GET /auth/profile
+2025-08-21 21:21:51 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL - 
+    /* <criteria> */ select
+        ar1_0.id,
+        ar1_0.api_description,
+        ar1_0.api_name,
+        ar1_0.api_path,
+        ar1_0.created_at,
+        ar1_0.created_by,
+        ar1_0.http_method,
+        ar1_0.is_enabled,
+        ar1_0.is_public,
+        ar1_0.module_name,
+        ar1_0.sort_order,
+        ar1_0.updated_at,
+        ar1_0.updated_by 
+    from
+        api_resources ar1_0 
+    where
+        ar1_0.is_public 
+        and ar1_0.is_enabled
+2025-08-21 21:21:51 [http-nio-8080-exec-3] DEBUG org.hibernate.SQL - 
+    /* <criteria> */ select
+        ar1_0.id,
+        ar1_0.api_description,
+        ar1_0.api_name,
+        ar1_0.api_path,
+        ar1_0.created_at,
+        ar1_0.created_by,
+        ar1_0.http_method,
+        ar1_0.is_enabled,
+        ar1_0.is_public,
+        ar1_0.module_name,
+        ar1_0.sort_order,
+        ar1_0.updated_at,
+        ar1_0.updated_by 
+    from
+        api_resources ar1_0 
+    where
+        ar1_0.is_public 
+        and ar1_0.is_enabled
+2025-08-21 21:21:51 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    /* <criteria> */ select
+        ar1_0.id,
+        ar1_0.api_description,
+        ar1_0.api_name,
+        ar1_0.api_path,
+        ar1_0.created_at,
+        ar1_0.created_by,
+        ar1_0.http_method,
+        ar1_0.is_enabled,
+        ar1_0.is_public,
+        ar1_0.module_name,
+        ar1_0.sort_order,
+        ar1_0.updated_at,
+        ar1_0.updated_by 
+    from
+        api_resources ar1_0 
+    where
+        ar1_0.is_public 
+        and ar1_0.is_enabled
+2025-08-21 21:21:51 [http-nio-8080-exec-4] DEBUG c.a.service.DynamicPermissionService - 檢查權限: GET /auth/profile
+2025-08-21 21:21:51 [http-nio-8080-exec-5] DEBUG c.a.service.DynamicPermissionService - 檢查權限: GET /auth/profile
+2025-08-21 21:21:51 [http-nio-8080-exec-3] DEBUG c.a.service.DynamicPermissionService - 檢查權限: GET /auth/profile
+2025-08-21 21:21:51 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    /* <criteria> */ select
+        ar1_0.id,
+        ar1_0.api_description,
+        ar1_0.api_name,
+        ar1_0.api_path,
+        ar1_0.created_at,
+        ar1_0.created_by,
+        ar1_0.http_method,
+        ar1_0.is_enabled,
+        ar1_0.is_public,
+        ar1_0.module_name,
+        ar1_0.sort_order,
+        ar1_0.updated_at,
+        ar1_0.updated_by 
+    from
+        api_resources ar1_0 
+    where
+        ar1_0.is_public 
+        and ar1_0.is_enabled
+2025-08-21 21:21:51 [http-nio-8080-exec-3] DEBUG org.hibernate.SQL - 
+    /* <criteria> */ select
+        ar1_0.id,
+        ar1_0.api_description,
+        ar1_0.api_name,
+        ar1_0.api_path,
+        ar1_0.created_at,
+        ar1_0.created_by,
+        ar1_0.http_method,
+        ar1_0.is_enabled,
+        ar1_0.is_public,
+        ar1_0.module_name,
+        ar1_0.sort_order,
+        ar1_0.updated_at,
+        ar1_0.updated_by 
+    from
+        api_resources ar1_0 
+    where
+        ar1_0.is_public 
+        and ar1_0.is_enabled
+2025-08-21 21:21:51 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL - 
+    /* <criteria> */ select
+        ar1_0.id,
+        ar1_0.api_description,
+        ar1_0.api_name,
+        ar1_0.api_path,
+        ar1_0.created_at,
+        ar1_0.created_by,
+        ar1_0.http_method,
+        ar1_0.is_enabled,
+        ar1_0.is_public,
+        ar1_0.module_name,
+        ar1_0.sort_order,
+        ar1_0.updated_at,
+        ar1_0.updated_by 
+    from
+        api_resources ar1_0 
+    where
+        ar1_0.is_public 
+        and ar1_0.is_enabled
+2025-08-21 21:21:51 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        DISTINCT ar 
+    FROM
+        ApiResource ar 
+    JOIN
+        RoleApiPermission rap 
+            ON ar.id = rap.apiResourceId 
+    JOIN
+        User u 
+            ON u.id = :userId 
+    JOIN
+        u.roles r 
+            ON r.id = rap.roleId 
+    WHERE
+        ar.isEnabled = true 
+    ORDER BY
+        ar.sortOrder */ select
+            distinct ar1_0.id,
+            ar1_0.api_description,
+            ar1_0.api_name,
+            ar1_0.api_path,
+            ar1_0.created_at,
+            ar1_0.created_by,
+            ar1_0.http_method,
+            ar1_0.is_enabled,
+            ar1_0.is_public,
+            ar1_0.module_name,
+            ar1_0.sort_order,
+            ar1_0.updated_at,
+            ar1_0.updated_by 
+        from
+            api_resources ar1_0 
+        join
+            role_api_permissions rap1_0 
+                on ar1_0.id=rap1_0.api_resource_id 
+        join
+            users u1_0 
+                on u1_0.id=? 
+        join
+            user_roles r1_0 
+                on u1_0.id=r1_0.user_id 
+                and r1_0.role_id=rap1_0.role_id 
+        where
+            ar1_0.is_enabled=true 
+        order by
+            ar1_0.sort_order
+2025-08-21 21:21:51 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        DISTINCT ar 
+    FROM
+        ApiResource ar 
+    JOIN
+        RoleApiPermission rap 
+            ON ar.id = rap.apiResourceId 
+    JOIN
+        User u 
+            ON u.id = :userId 
+    JOIN
+        u.roles r 
+            ON r.id = rap.roleId 
+    WHERE
+        ar.isEnabled = true 
+    ORDER BY
+        ar.sortOrder */ select
+            distinct ar1_0.id,
+            ar1_0.api_description,
+            ar1_0.api_name,
+            ar1_0.api_path,
+            ar1_0.created_at,
+            ar1_0.created_by,
+            ar1_0.http_method,
+            ar1_0.is_enabled,
+            ar1_0.is_public,
+            ar1_0.module_name,
+            ar1_0.sort_order,
+            ar1_0.updated_at,
+            ar1_0.updated_by 
+        from
+            api_resources ar1_0 
+        join
+            role_api_permissions rap1_0 
+                on ar1_0.id=rap1_0.api_resource_id 
+        join
+            users u1_0 
+                on u1_0.id=? 
+        join
+            user_roles r1_0 
+                on u1_0.id=r1_0.user_id 
+                and r1_0.role_id=rap1_0.role_id 
+        where
+            ar1_0.is_enabled=true 
+        order by
+            ar1_0.sort_order
+2025-08-21 21:21:51 [http-nio-8080-exec-3] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        DISTINCT ar 
+    FROM
+        ApiResource ar 
+    JOIN
+        RoleApiPermission rap 
+            ON ar.id = rap.apiResourceId 
+    JOIN
+        User u 
+            ON u.id = :userId 
+    JOIN
+        u.roles r 
+            ON r.id = rap.roleId 
+    WHERE
+        ar.isEnabled = true 
+    ORDER BY
+        ar.sortOrder */ select
+            distinct ar1_0.id,
+            ar1_0.api_description,
+            ar1_0.api_name,
+            ar1_0.api_path,
+            ar1_0.created_at,
+            ar1_0.created_by,
+            ar1_0.http_method,
+            ar1_0.is_enabled,
+            ar1_0.is_public,
+            ar1_0.module_name,
+            ar1_0.sort_order,
+            ar1_0.updated_at,
+            ar1_0.updated_by 
+        from
+            api_resources ar1_0 
+        join
+            role_api_permissions rap1_0 
+                on ar1_0.id=rap1_0.api_resource_id 
+        join
+            users u1_0 
+                on u1_0.id=? 
+        join
+            user_roles r1_0 
+                on u1_0.id=r1_0.user_id 
+                and r1_0.role_id=rap1_0.role_id 
+        where
+            ar1_0.is_enabled=true 
+        order by
+            ar1_0.sort_order
+2025-08-21 21:21:51 [http-nio-8080-exec-4] DEBUG c.a.service.DynamicPermissionService - 用戶 5 有權限訪問: GET /auth/profile
+2025-08-21 21:21:51 [http-nio-8080-exec-5] DEBUG c.a.service.DynamicPermissionService - 用戶 5 有權限訪問: GET /auth/profile
+2025-08-21 21:21:51 [http-nio-8080-exec-4] DEBUG c.a.security.DynamicPermissionFilter - 權限檢查通過: GET /auth/profile
+2025-08-21 21:21:51 [http-nio-8080-exec-5] DEBUG c.a.security.DynamicPermissionFilter - 權限檢查通過: GET /auth/profile
+2025-08-21 21:21:51 [http-nio-8080-exec-3] DEBUG c.a.service.DynamicPermissionService - 用戶 5 有權限訪問: GET /auth/profile
+2025-08-21 21:21:51 [http-nio-8080-exec-3] DEBUG c.a.security.DynamicPermissionFilter - 權限檢查通過: GET /auth/profile
+2025-08-21 21:21:51 [http-nio-8080-exec-5] DEBUG o.s.security.web.FilterChainProxy - Secured GET /auth/profile
+2025-08-21 21:21:51 [http-nio-8080-exec-4] DEBUG o.s.security.web.FilterChainProxy - Secured GET /auth/profile
+2025-08-21 21:21:51 [http-nio-8080-exec-3] DEBUG o.s.security.web.FilterChainProxy - Secured GET /auth/profile
+2025-08-21 21:21:51 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        u 
+    FROM
+        User u 
+    JOIN
+        
+    FETCH
+        u.roles 
+    WHERE
+        u.username = :username */ select
+            u1_0.id,
+            u1_0.created_at,
+            u1_0.email,
+            u1_0.full_name,
+            u1_0.password_hash,
+            r1_0.user_id,
+            r1_1.id,
+            r1_1.created_at,
+            r1_1.description,
+            r1_1.name,
+            r1_1.updated_at,
+            u1_0.status,
+            u1_0.updated_at,
+            u1_0.username 
+        from
+            users u1_0 
+        join
+            (user_roles r1_0 
+        join
+            roles r1_1 
+                on r1_1.id=r1_0.role_id) 
+            on u1_0.id=r1_0.user_id 
+        where
+            u1_0.username=?
+2025-08-21 21:21:51 [http-nio-8080-exec-3] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        u 
+    FROM
+        User u 
+    JOIN
+        
+    FETCH
+        u.roles 
+    WHERE
+        u.username = :username */ select
+            u1_0.id,
+            u1_0.created_at,
+            u1_0.email,
+            u1_0.full_name,
+            u1_0.password_hash,
+            r1_0.user_id,
+            r1_1.id,
+            r1_1.created_at,
+            r1_1.description,
+            r1_1.name,
+            r1_1.updated_at,
+            u1_0.status,
+            u1_0.updated_at,
+            u1_0.username 
+        from
+            users u1_0 
+        join
+            (user_roles r1_0 
+        join
+            roles r1_1 
+                on r1_1.id=r1_0.role_id) 
+            on u1_0.id=r1_0.user_id 
+        where
+            u1_0.username=?
+2025-08-21 21:21:51 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        u 
+    FROM
+        User u 
+    JOIN
+        
+    FETCH
+        u.roles 
+    WHERE
+        u.username = :username */ select
+            u1_0.id,
+            u1_0.created_at,
+            u1_0.email,
+            u1_0.full_name,
+            u1_0.password_hash,
+            r1_0.user_id,
+            r1_1.id,
+            r1_1.created_at,
+            r1_1.description,
+            r1_1.name,
+            r1_1.updated_at,
+            u1_0.status,
+            u1_0.updated_at,
+            u1_0.username 
+        from
+            users u1_0 
+        join
+            (user_roles r1_0 
+        join
+            roles r1_1 
+                on r1_1.id=r1_0.role_id) 
+            on u1_0.id=r1_0.user_id 
+        where
+            u1_0.username=?
+2025-08-21 21:22:23 [http-nio-8080-exec-8] DEBUG o.s.security.web.FilterChainProxy - Securing POST /auth/logout
+2025-08-21 21:22:23 [http-nio-8080-exec-8] DEBUG c.a.security.JwtAuthenticationFilter - Authorization header: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImlhdCI6MTc1NTc4MjQ5MywiZXhwIjoxNzU1ODY4ODkzfQ.26m0oj_mAAmf4hpPR5bpREqtz3-7BmU-FiGKcJMXmCKw5Hqoz76AbxloN_cccVjl9aV_L4ya4OygR37qxOST8Q
+2025-08-21 21:22:23 [http-nio-8080-exec-8] DEBUG c.a.security.JwtAuthenticationFilter - Extracted JWT: eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImlhdCI6MTc1NTc4MjQ5MywiZXhwIjoxNzU1ODY4ODkzfQ.26m0oj_mAAmf4hpPR5bpREqtz3-7BmU-FiGKcJMXmCKw5Hqoz76AbxloN_cccVjl9aV_L4ya4OygR37qxOST8Q
+2025-08-21 21:22:23 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        u 
+    FROM
+        User u 
+    JOIN
+        
+    FETCH
+        u.roles 
+    WHERE
+        u.username = :username */ select
+            u1_0.id,
+            u1_0.created_at,
+            u1_0.email,
+            u1_0.full_name,
+            u1_0.password_hash,
+            r1_0.user_id,
+            r1_1.id,
+            r1_1.created_at,
+            r1_1.description,
+            r1_1.name,
+            r1_1.updated_at,
+            u1_0.status,
+            u1_0.updated_at,
+            u1_0.username 
+        from
+            users u1_0 
+        join
+            (user_roles r1_0 
+        join
+            roles r1_1 
+                on r1_1.id=r1_0.role_id) 
+            on u1_0.id=r1_0.user_id 
+        where
+            u1_0.username=?
+2025-08-21 21:22:23 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        DISTINCT m.permission 
+    FROM
+        Menu m 
+    JOIN
+        m.roles r 
+    JOIN
+        r.users u 
+    WHERE
+        u.id = :userId 
+        AND m.permission IS NOT NULL 
+        AND m.permission <> '' */ select
+            distinct m1_0.permission 
+        from
+            menus m1_0 
+        join
+            (role_menus r1_0 
+        join
+            roles r1_1 
+                on r1_1.id=r1_0.role_id) 
+            on m1_0.id=r1_0.menu_id 
+        join
+            user_roles u1_0 
+                on r1_1.id=u1_0.role_id 
+        where
+            u1_0.user_id=? 
+            and m1_0.permission is not null 
+            and m1_0.permission!=''
+2025-08-21 21:22:23 [http-nio-8080-exec-8] DEBUG c.a.security.DynamicPermissionFilter - 動態權限檢查: POST /auth/logout
+2025-08-21 21:22:23 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL - 
+    /* <criteria> */ select
+        ar1_0.id,
+        ar1_0.api_description,
+        ar1_0.api_name,
+        ar1_0.api_path,
+        ar1_0.created_at,
+        ar1_0.created_by,
+        ar1_0.http_method,
+        ar1_0.is_enabled,
+        ar1_0.is_public,
+        ar1_0.module_name,
+        ar1_0.sort_order,
+        ar1_0.updated_at,
+        ar1_0.updated_by 
+    from
+        api_resources ar1_0 
+    where
+        ar1_0.is_public 
+        and ar1_0.is_enabled
+2025-08-21 21:22:23 [http-nio-8080-exec-8] DEBUG c.a.service.DynamicPermissionService - 檢查權限: POST /auth/logout
+2025-08-21 21:22:23 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL - 
+    /* <criteria> */ select
+        ar1_0.id,
+        ar1_0.api_description,
+        ar1_0.api_name,
+        ar1_0.api_path,
+        ar1_0.created_at,
+        ar1_0.created_by,
+        ar1_0.http_method,
+        ar1_0.is_enabled,
+        ar1_0.is_public,
+        ar1_0.module_name,
+        ar1_0.sort_order,
+        ar1_0.updated_at,
+        ar1_0.updated_by 
+    from
+        api_resources ar1_0 
+    where
+        ar1_0.is_public 
+        and ar1_0.is_enabled
+2025-08-21 21:22:23 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        DISTINCT ar 
+    FROM
+        ApiResource ar 
+    JOIN
+        RoleApiPermission rap 
+            ON ar.id = rap.apiResourceId 
+    JOIN
+        User u 
+            ON u.id = :userId 
+    JOIN
+        u.roles r 
+            ON r.id = rap.roleId 
+    WHERE
+        ar.isEnabled = true 
+    ORDER BY
+        ar.sortOrder */ select
+            distinct ar1_0.id,
+            ar1_0.api_description,
+            ar1_0.api_name,
+            ar1_0.api_path,
+            ar1_0.created_at,
+            ar1_0.created_by,
+            ar1_0.http_method,
+            ar1_0.is_enabled,
+            ar1_0.is_public,
+            ar1_0.module_name,
+            ar1_0.sort_order,
+            ar1_0.updated_at,
+            ar1_0.updated_by 
+        from
+            api_resources ar1_0 
+        join
+            role_api_permissions rap1_0 
+                on ar1_0.id=rap1_0.api_resource_id 
+        join
+            users u1_0 
+                on u1_0.id=? 
+        join
+            user_roles r1_0 
+                on u1_0.id=r1_0.user_id 
+                and r1_0.role_id=rap1_0.role_id 
+        where
+            ar1_0.is_enabled=true 
+        order by
+            ar1_0.sort_order
+2025-08-21 21:22:23 [http-nio-8080-exec-8] WARN  c.a.service.DynamicPermissionService - 用戶 5 無權限訪問: POST /auth/logout
+2025-08-21 21:22:23 [http-nio-8080-exec-8] WARN  c.a.security.DynamicPermissionFilter - 用戶訪問被拒絕: POST /auth/logout
+2025-08-21 21:22:30 [http-nio-8080-exec-9] DEBUG o.s.security.web.FilterChainProxy - Securing POST /auth/login
+2025-08-21 21:22:30 [http-nio-8080-exec-9] DEBUG c.a.security.JwtAuthenticationFilter - Authorization header: null
+2025-08-21 21:22:30 [http-nio-8080-exec-9] DEBUG c.a.security.JwtAuthenticationFilter - No valid Bearer token found in Authorization header
+2025-08-21 21:22:30 [http-nio-8080-exec-9] DEBUG c.a.security.DynamicPermissionFilter - 動態權限檢查: POST /auth/login
+2025-08-21 21:22:30 [http-nio-8080-exec-9] DEBUG org.hibernate.SQL - 
+    /* <criteria> */ select
+        ar1_0.id,
+        ar1_0.api_description,
+        ar1_0.api_name,
+        ar1_0.api_path,
+        ar1_0.created_at,
+        ar1_0.created_by,
+        ar1_0.http_method,
+        ar1_0.is_enabled,
+        ar1_0.is_public,
+        ar1_0.module_name,
+        ar1_0.sort_order,
+        ar1_0.updated_at,
+        ar1_0.updated_by 
+    from
+        api_resources ar1_0 
+    where
+        ar1_0.is_public 
+        and ar1_0.is_enabled
+2025-08-21 21:22:30 [http-nio-8080-exec-9] DEBUG c.a.security.DynamicPermissionFilter - 公開API，允許訪問: POST /auth/login
+2025-08-21 21:22:30 [http-nio-8080-exec-9] DEBUG o.s.s.w.a.AnonymousAuthenticationFilter - Set SecurityContextHolder to anonymous SecurityContext
+2025-08-21 21:22:30 [http-nio-8080-exec-9] DEBUG o.s.security.web.FilterChainProxy - Secured POST /auth/login
+2025-08-21 21:22:30 [http-nio-8080-exec-9] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        u 
+    FROM
+        User u 
+    JOIN
+        
+    FETCH
+        u.roles 
+    WHERE
+        u.username = :username */ select
+            u1_0.id,
+            u1_0.created_at,
+            u1_0.email,
+            u1_0.full_name,
+            u1_0.password_hash,
+            r1_0.user_id,
+            r1_1.id,
+            r1_1.created_at,
+            r1_1.description,
+            r1_1.name,
+            r1_1.updated_at,
+            u1_0.status,
+            u1_0.updated_at,
+            u1_0.username 
+        from
+            users u1_0 
+        join
+            (user_roles r1_0 
+        join
+            roles r1_1 
+                on r1_1.id=r1_0.role_id) 
+            on u1_0.id=r1_0.user_id 
+        where
+            u1_0.username=?
+2025-08-21 21:22:30 [http-nio-8080-exec-9] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        DISTINCT m.permission 
+    FROM
+        Menu m 
+    JOIN
+        m.roles r 
+    JOIN
+        r.users u 
+    WHERE
+        u.id = :userId 
+        AND m.permission IS NOT NULL 
+        AND m.permission <> '' */ select
+            distinct m1_0.permission 
+        from
+            menus m1_0 
+        join
+            (role_menus r1_0 
+        join
+            roles r1_1 
+                on r1_1.id=r1_0.role_id) 
+            on m1_0.id=r1_0.menu_id 
+        join
+            user_roles u1_0 
+                on r1_1.id=u1_0.role_id 
+        where
+            u1_0.user_id=? 
+            and m1_0.permission is not null 
+            and m1_0.permission!=''
+2025-08-21 21:22:31 [http-nio-8080-exec-9] DEBUG o.s.s.a.d.DaoAuthenticationProvider - Authenticated user
+2025-08-21 21:22:31 [http-nio-8080-exec-9] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        u 
+    FROM
+        User u 
+    JOIN
+        
+    FETCH
+        u.roles 
+    WHERE
+        u.username = :username */ select
+            u1_0.id,
+            u1_0.created_at,
+            u1_0.email,
+            u1_0.full_name,
+            u1_0.password_hash,
+            r1_0.user_id,
+            r1_1.id,
+            r1_1.created_at,
+            r1_1.description,
+            r1_1.name,
+            r1_1.updated_at,
+            u1_0.status,
+            u1_0.updated_at,
+            u1_0.username 
+        from
+            users u1_0 
+        join
+            (user_roles r1_0 
+        join
+            roles r1_1 
+                on r1_1.id=r1_0.role_id) 
+            on u1_0.id=r1_0.user_id 
+        where
+            u1_0.username=?
+2025-08-21 21:22:31 [http-nio-8080-exec-9] DEBUG org.hibernate.SQL - 
+    /* insert for
+        com.alertsystem.entity.LoginLog */insert 
+    into
+        login_logs (ip_address, login_time, status, user_id, user_agent) 
+    values
+        (?, ?, ?, ?, ?)
+2025-08-21 21:22:31 [http-nio-8080-exec-10] DEBUG o.s.security.web.FilterChainProxy - Securing GET /auth/profile
+2025-08-21 21:22:31 [http-nio-8080-exec-10] DEBUG c.a.security.JwtAuthenticationFilter - Authorization header: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImlhdCI6MTc1NTc4MjU1MSwiZXhwIjoxNzU1ODY4OTUxfQ.cVW0wVfND5UubNczeXug1MxqzfFZuHPchM2N7lhZFNO_ezoYymKHpmXozZyp7VzBk16EzsOinp13778hkUe2Pw
+2025-08-21 21:22:31 [http-nio-8080-exec-10] DEBUG c.a.security.JwtAuthenticationFilter - Extracted JWT: eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImlhdCI6MTc1NTc4MjU1MSwiZXhwIjoxNzU1ODY4OTUxfQ.cVW0wVfND5UubNczeXug1MxqzfFZuHPchM2N7lhZFNO_ezoYymKHpmXozZyp7VzBk16EzsOinp13778hkUe2Pw
+2025-08-21 21:22:31 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        u 
+    FROM
+        User u 
+    JOIN
+        
+    FETCH
+        u.roles 
+    WHERE
+        u.username = :username */ select
+            u1_0.id,
+            u1_0.created_at,
+            u1_0.email,
+            u1_0.full_name,
+            u1_0.password_hash,
+            r1_0.user_id,
+            r1_1.id,
+            r1_1.created_at,
+            r1_1.description,
+            r1_1.name,
+            r1_1.updated_at,
+            u1_0.status,
+            u1_0.updated_at,
+            u1_0.username 
+        from
+            users u1_0 
+        join
+            (user_roles r1_0 
+        join
+            roles r1_1 
+                on r1_1.id=r1_0.role_id) 
+            on u1_0.id=r1_0.user_id 
+        where
+            u1_0.username=?
+2025-08-21 21:22:31 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        DISTINCT m.permission 
+    FROM
+        Menu m 
+    JOIN
+        m.roles r 
+    JOIN
+        r.users u 
+    WHERE
+        u.id = :userId 
+        AND m.permission IS NOT NULL 
+        AND m.permission <> '' */ select
+            distinct m1_0.permission 
+        from
+            menus m1_0 
+        join
+            (role_menus r1_0 
+        join
+            roles r1_1 
+                on r1_1.id=r1_0.role_id) 
+            on m1_0.id=r1_0.menu_id 
+        join
+            user_roles u1_0 
+                on r1_1.id=u1_0.role_id 
+        where
+            u1_0.user_id=? 
+            and m1_0.permission is not null 
+            and m1_0.permission!=''
+2025-08-21 21:22:31 [http-nio-8080-exec-10] DEBUG c.a.security.DynamicPermissionFilter - 動態權限檢查: GET /auth/profile
+2025-08-21 21:22:31 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL - 
+    /* <criteria> */ select
+        ar1_0.id,
+        ar1_0.api_description,
+        ar1_0.api_name,
+        ar1_0.api_path,
+        ar1_0.created_at,
+        ar1_0.created_by,
+        ar1_0.http_method,
+        ar1_0.is_enabled,
+        ar1_0.is_public,
+        ar1_0.module_name,
+        ar1_0.sort_order,
+        ar1_0.updated_at,
+        ar1_0.updated_by 
+    from
+        api_resources ar1_0 
+    where
+        ar1_0.is_public 
+        and ar1_0.is_enabled
+2025-08-21 21:22:31 [http-nio-8080-exec-10] DEBUG c.a.service.DynamicPermissionService - 檢查權限: GET /auth/profile
+2025-08-21 21:22:31 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL - 
+    /* <criteria> */ select
+        ar1_0.id,
+        ar1_0.api_description,
+        ar1_0.api_name,
+        ar1_0.api_path,
+        ar1_0.created_at,
+        ar1_0.created_by,
+        ar1_0.http_method,
+        ar1_0.is_enabled,
+        ar1_0.is_public,
+        ar1_0.module_name,
+        ar1_0.sort_order,
+        ar1_0.updated_at,
+        ar1_0.updated_by 
+    from
+        api_resources ar1_0 
+    where
+        ar1_0.is_public 
+        and ar1_0.is_enabled
+2025-08-21 21:22:31 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        DISTINCT ar 
+    FROM
+        ApiResource ar 
+    JOIN
+        RoleApiPermission rap 
+            ON ar.id = rap.apiResourceId 
+    JOIN
+        User u 
+            ON u.id = :userId 
+    JOIN
+        u.roles r 
+            ON r.id = rap.roleId 
+    WHERE
+        ar.isEnabled = true 
+    ORDER BY
+        ar.sortOrder */ select
+            distinct ar1_0.id,
+            ar1_0.api_description,
+            ar1_0.api_name,
+            ar1_0.api_path,
+            ar1_0.created_at,
+            ar1_0.created_by,
+            ar1_0.http_method,
+            ar1_0.is_enabled,
+            ar1_0.is_public,
+            ar1_0.module_name,
+            ar1_0.sort_order,
+            ar1_0.updated_at,
+            ar1_0.updated_by 
+        from
+            api_resources ar1_0 
+        join
+            role_api_permissions rap1_0 
+                on ar1_0.id=rap1_0.api_resource_id 
+        join
+            users u1_0 
+                on u1_0.id=? 
+        join
+            user_roles r1_0 
+                on u1_0.id=r1_0.user_id 
+                and r1_0.role_id=rap1_0.role_id 
+        where
+            ar1_0.is_enabled=true 
+        order by
+            ar1_0.sort_order
+2025-08-21 21:22:31 [http-nio-8080-exec-10] DEBUG c.a.service.DynamicPermissionService - 用戶 5 有權限訪問: GET /auth/profile
+2025-08-21 21:22:31 [http-nio-8080-exec-10] DEBUG c.a.security.DynamicPermissionFilter - 權限檢查通過: GET /auth/profile
+2025-08-21 21:22:31 [http-nio-8080-exec-10] DEBUG o.s.security.web.FilterChainProxy - Secured GET /auth/profile
+2025-08-21 21:22:31 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        u 
+    FROM
+        User u 
+    JOIN
+        
+    FETCH
+        u.roles 
+    WHERE
+        u.username = :username */ select
+            u1_0.id,
+            u1_0.created_at,
+            u1_0.email,
+            u1_0.full_name,
+            u1_0.password_hash,
+            r1_0.user_id,
+            r1_1.id,
+            r1_1.created_at,
+            r1_1.description,
+            r1_1.name,
+            r1_1.updated_at,
+            u1_0.status,
+            u1_0.updated_at,
+            u1_0.username 
+        from
+            users u1_0 
+        join
+            (user_roles r1_0 
+        join
+            roles r1_1 
+                on r1_1.id=r1_0.role_id) 
+            on u1_0.id=r1_0.user_id 
+        where
+            u1_0.username=?
+2025-08-21 21:25:50 [http-nio-8080-exec-7] DEBUG o.s.security.web.FilterChainProxy - Securing GET /menus/user
+2025-08-21 21:25:50 [http-nio-8080-exec-7] DEBUG c.a.security.JwtAuthenticationFilter - Authorization header: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImlhdCI6MTc1NTc2NjgyNSwiZXhwIjoxNzU1ODUzMjI1fQ.z6hkMTTRyztG7w_3YpiJT3ZYMzlijclOMHvPxTPvqXu8oFJFzmYM6O93Fl3NV3dC-pd0UOuZIHJ5kbbM-aGBRg
+2025-08-21 21:25:50 [http-nio-8080-exec-7] DEBUG c.a.security.JwtAuthenticationFilter - Extracted JWT: eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImlhdCI6MTc1NTc2NjgyNSwiZXhwIjoxNzU1ODUzMjI1fQ.z6hkMTTRyztG7w_3YpiJT3ZYMzlijclOMHvPxTPvqXu8oFJFzmYM6O93Fl3NV3dC-pd0UOuZIHJ5kbbM-aGBRg
+2025-08-21 21:25:50 [http-nio-8080-exec-7] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        u 
+    FROM
+        User u 
+    JOIN
+        
+    FETCH
+        u.roles 
+    WHERE
+        u.username = :username */ select
+            u1_0.id,
+            u1_0.created_at,
+            u1_0.email,
+            u1_0.full_name,
+            u1_0.password_hash,
+            r1_0.user_id,
+            r1_1.id,
+            r1_1.created_at,
+            r1_1.description,
+            r1_1.name,
+            r1_1.updated_at,
+            u1_0.status,
+            u1_0.updated_at,
+            u1_0.username 
+        from
+            users u1_0 
+        join
+            (user_roles r1_0 
+        join
+            roles r1_1 
+                on r1_1.id=r1_0.role_id) 
+            on u1_0.id=r1_0.user_id 
+        where
+            u1_0.username=?
+2025-08-21 21:25:50 [http-nio-8080-exec-7] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        DISTINCT m.permission 
+    FROM
+        Menu m 
+    JOIN
+        m.roles r 
+    JOIN
+        r.users u 
+    WHERE
+        u.id = :userId 
+        AND m.permission IS NOT NULL 
+        AND m.permission <> '' */ select
+            distinct m1_0.permission 
+        from
+            menus m1_0 
+        join
+            (role_menus r1_0 
+        join
+            roles r1_1 
+                on r1_1.id=r1_0.role_id) 
+            on m1_0.id=r1_0.menu_id 
+        join
+            user_roles u1_0 
+                on r1_1.id=u1_0.role_id 
+        where
+            u1_0.user_id=? 
+            and m1_0.permission is not null 
+            and m1_0.permission!=''
+2025-08-21 21:25:50 [http-nio-8080-exec-7] DEBUG c.a.security.DynamicPermissionFilter - 動態權限檢查: GET /menus/user
+2025-08-21 21:25:50 [http-nio-8080-exec-7] DEBUG org.hibernate.SQL - 
+    /* <criteria> */ select
+        ar1_0.id,
+        ar1_0.api_description,
+        ar1_0.api_name,
+        ar1_0.api_path,
+        ar1_0.created_at,
+        ar1_0.created_by,
+        ar1_0.http_method,
+        ar1_0.is_enabled,
+        ar1_0.is_public,
+        ar1_0.module_name,
+        ar1_0.sort_order,
+        ar1_0.updated_at,
+        ar1_0.updated_by 
+    from
+        api_resources ar1_0 
+    where
+        ar1_0.is_public 
+        and ar1_0.is_enabled
+2025-08-21 21:25:50 [http-nio-8080-exec-7] DEBUG c.a.service.DynamicPermissionService - 檢查權限: GET /menus/user
+2025-08-21 21:25:50 [http-nio-8080-exec-7] DEBUG org.hibernate.SQL - 
+    /* <criteria> */ select
+        ar1_0.id,
+        ar1_0.api_description,
+        ar1_0.api_name,
+        ar1_0.api_path,
+        ar1_0.created_at,
+        ar1_0.created_by,
+        ar1_0.http_method,
+        ar1_0.is_enabled,
+        ar1_0.is_public,
+        ar1_0.module_name,
+        ar1_0.sort_order,
+        ar1_0.updated_at,
+        ar1_0.updated_by 
+    from
+        api_resources ar1_0 
+    where
+        ar1_0.is_public 
+        and ar1_0.is_enabled
+2025-08-21 21:25:50 [http-nio-8080-exec-7] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        DISTINCT ar 
+    FROM
+        ApiResource ar 
+    JOIN
+        RoleApiPermission rap 
+            ON ar.id = rap.apiResourceId 
+    JOIN
+        User u 
+            ON u.id = :userId 
+    JOIN
+        u.roles r 
+            ON r.id = rap.roleId 
+    WHERE
+        ar.isEnabled = true 
+    ORDER BY
+        ar.sortOrder */ select
+            distinct ar1_0.id,
+            ar1_0.api_description,
+            ar1_0.api_name,
+            ar1_0.api_path,
+            ar1_0.created_at,
+            ar1_0.created_by,
+            ar1_0.http_method,
+            ar1_0.is_enabled,
+            ar1_0.is_public,
+            ar1_0.module_name,
+            ar1_0.sort_order,
+            ar1_0.updated_at,
+            ar1_0.updated_by 
+        from
+            api_resources ar1_0 
+        join
+            role_api_permissions rap1_0 
+                on ar1_0.id=rap1_0.api_resource_id 
+        join
+            users u1_0 
+                on u1_0.id=? 
+        join
+            user_roles r1_0 
+                on u1_0.id=r1_0.user_id 
+                and r1_0.role_id=rap1_0.role_id 
+        where
+            ar1_0.is_enabled=true 
+        order by
+            ar1_0.sort_order
+2025-08-21 21:25:50 [http-nio-8080-exec-7] WARN  c.a.service.DynamicPermissionService - 用戶 5 無權限訪問: GET /menus/user
+2025-08-21 21:25:50 [http-nio-8080-exec-7] WARN  c.a.security.DynamicPermissionFilter - 用戶訪問被拒絕: GET /menus/user
+2025-08-21 21:28:27 [http-nio-8080-exec-1] DEBUG o.s.security.web.FilterChainProxy - Securing GET /menus/user
+2025-08-21 21:28:27 [http-nio-8080-exec-1] DEBUG c.a.security.JwtAuthenticationFilter - Authorization header: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImlhdCI6MTc1NTc2NjgyNSwiZXhwIjoxNzU1ODUzMjI1fQ.z6hkMTTRyztG7w_3YpiJT3ZYMzlijclOMHvPxTPvqXu8oFJFzmYM6O93Fl3NV3dC-pd0UOuZIHJ5kbbM-aGBRg
+2025-08-21 21:28:27 [http-nio-8080-exec-1] DEBUG c.a.security.JwtAuthenticationFilter - Extracted JWT: eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImlhdCI6MTc1NTc2NjgyNSwiZXhwIjoxNzU1ODUzMjI1fQ.z6hkMTTRyztG7w_3YpiJT3ZYMzlijclOMHvPxTPvqXu8oFJFzmYM6O93Fl3NV3dC-pd0UOuZIHJ5kbbM-aGBRg
+2025-08-21 21:28:27 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        u 
+    FROM
+        User u 
+    JOIN
+        
+    FETCH
+        u.roles 
+    WHERE
+        u.username = :username */ select
+            u1_0.id,
+            u1_0.created_at,
+            u1_0.email,
+            u1_0.full_name,
+            u1_0.password_hash,
+            r1_0.user_id,
+            r1_1.id,
+            r1_1.created_at,
+            r1_1.description,
+            r1_1.name,
+            r1_1.updated_at,
+            u1_0.status,
+            u1_0.updated_at,
+            u1_0.username 
+        from
+            users u1_0 
+        join
+            (user_roles r1_0 
+        join
+            roles r1_1 
+                on r1_1.id=r1_0.role_id) 
+            on u1_0.id=r1_0.user_id 
+        where
+            u1_0.username=?
+2025-08-21 21:28:27 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        DISTINCT m.permission 
+    FROM
+        Menu m 
+    JOIN
+        m.roles r 
+    JOIN
+        r.users u 
+    WHERE
+        u.id = :userId 
+        AND m.permission IS NOT NULL 
+        AND m.permission <> '' */ select
+            distinct m1_0.permission 
+        from
+            menus m1_0 
+        join
+            (role_menus r1_0 
+        join
+            roles r1_1 
+                on r1_1.id=r1_0.role_id) 
+            on m1_0.id=r1_0.menu_id 
+        join
+            user_roles u1_0 
+                on r1_1.id=u1_0.role_id 
+        where
+            u1_0.user_id=? 
+            and m1_0.permission is not null 
+            and m1_0.permission!=''
+2025-08-21 21:28:27 [http-nio-8080-exec-1] DEBUG c.a.security.DynamicPermissionFilter - 動態權限檢查: GET /menus/user
+2025-08-21 21:28:27 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - 
+    /* <criteria> */ select
+        ar1_0.id,
+        ar1_0.api_description,
+        ar1_0.api_name,
+        ar1_0.api_path,
+        ar1_0.created_at,
+        ar1_0.created_by,
+        ar1_0.http_method,
+        ar1_0.is_enabled,
+        ar1_0.is_public,
+        ar1_0.module_name,
+        ar1_0.sort_order,
+        ar1_0.updated_at,
+        ar1_0.updated_by 
+    from
+        api_resources ar1_0 
+    where
+        ar1_0.is_public 
+        and ar1_0.is_enabled
+2025-08-21 21:28:27 [http-nio-8080-exec-1] DEBUG c.a.service.DynamicPermissionService - 檢查權限: GET /menus/user
+2025-08-21 21:28:27 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - 
+    /* <criteria> */ select
+        ar1_0.id,
+        ar1_0.api_description,
+        ar1_0.api_name,
+        ar1_0.api_path,
+        ar1_0.created_at,
+        ar1_0.created_by,
+        ar1_0.http_method,
+        ar1_0.is_enabled,
+        ar1_0.is_public,
+        ar1_0.module_name,
+        ar1_0.sort_order,
+        ar1_0.updated_at,
+        ar1_0.updated_by 
+    from
+        api_resources ar1_0 
+    where
+        ar1_0.is_public 
+        and ar1_0.is_enabled
+2025-08-21 21:28:27 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        DISTINCT ar 
+    FROM
+        ApiResource ar 
+    JOIN
+        RoleApiPermission rap 
+            ON ar.id = rap.apiResourceId 
+    JOIN
+        User u 
+            ON u.id = :userId 
+    JOIN
+        u.roles r 
+            ON r.id = rap.roleId 
+    WHERE
+        ar.isEnabled = true 
+    ORDER BY
+        ar.sortOrder */ select
+            distinct ar1_0.id,
+            ar1_0.api_description,
+            ar1_0.api_name,
+            ar1_0.api_path,
+            ar1_0.created_at,
+            ar1_0.created_by,
+            ar1_0.http_method,
+            ar1_0.is_enabled,
+            ar1_0.is_public,
+            ar1_0.module_name,
+            ar1_0.sort_order,
+            ar1_0.updated_at,
+            ar1_0.updated_by 
+        from
+            api_resources ar1_0 
+        join
+            role_api_permissions rap1_0 
+                on ar1_0.id=rap1_0.api_resource_id 
+        join
+            users u1_0 
+                on u1_0.id=? 
+        join
+            user_roles r1_0 
+                on u1_0.id=r1_0.user_id 
+                and r1_0.role_id=rap1_0.role_id 
+        where
+            ar1_0.is_enabled=true 
+        order by
+            ar1_0.sort_order
+2025-08-21 21:28:27 [http-nio-8080-exec-1] DEBUG c.a.service.DynamicPermissionService - 用戶 5 有權限訪問: GET /menus/user
+2025-08-21 21:28:27 [http-nio-8080-exec-1] DEBUG c.a.security.DynamicPermissionFilter - 權限檢查通過: GET /menus/user
+2025-08-21 21:28:27 [http-nio-8080-exec-1] DEBUG o.s.security.web.FilterChainProxy - Secured GET /menus/user
+2025-08-21 21:28:27 [http-nio-8080-exec-1] ERROR c.a.exception.GlobalExceptionHandler - Unexpected exception occurred: 
+org.springframework.web.servlet.resource.NoResourceFoundException: No static resource menus/user.
+	at org.springframework.web.servlet.resource.ResourceHttpRequestHandler.handleRequest(ResourceHttpRequestHandler.java:585)
+	at org.springframework.web.servlet.mvc.HttpRequestHandlerAdapter.handle(HttpRequestHandlerAdapter.java:52)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:205)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:110)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:110)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.springframework.security.web.FilterChainProxy.lambda$doFilterInternal$3(FilterChainProxy.java:231)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:365)
+	at org.springframework.security.web.access.intercept.AuthorizationFilter.doFilter(AuthorizationFilter.java:100)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:126)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:120)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:131)
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:85)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.authentication.AnonymousAuthenticationFilter.doFilter(AnonymousAuthenticationFilter.java:100)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter.doFilter(SecurityContextHolderAwareRequestFilter.java:179)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.savedrequest.RequestCacheAwareFilter.doFilter(RequestCacheAwareFilter.java:63)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at com.alertsystem.security.DynamicPermissionFilter.doFilterInternal(DynamicPermissionFilter.java:74)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at com.alertsystem.security.JwtAuthenticationFilter.doFilterInternal(JwtAuthenticationFilter.java:60)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:107)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:93)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.web.filter.CorsFilter.doFilterInternal(CorsFilter.java:91)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.header.HeaderWriterFilter.doHeadersAfter(HeaderWriterFilter.java:90)
+	at org.springframework.security.web.header.HeaderWriterFilter.doFilterInternal(HeaderWriterFilter.java:75)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:82)
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:69)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter.doFilterInternal(WebAsyncManagerIntegrationFilter.java:62)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.session.DisableEncodeUrlFilter.doFilterInternal(DisableEncodeUrlFilter.java:42)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.FilterChainProxy.doFilterInternal(FilterChainProxy.java:233)
+	at org.springframework.security.web.FilterChainProxy.doFilter(FilterChainProxy.java:191)
+	at org.springframework.web.filter.DelegatingFilterProxy.invokeDelegate(DelegatingFilterProxy.java:352)
+	at org.springframework.web.filter.DelegatingFilterProxy.doFilter(DelegatingFilterProxy.java:268)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:340)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:391)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1744)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+2025-08-21 21:28:27 [http-nio-8080-exec-1] WARN  o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.web.servlet.resource.NoResourceFoundException: No static resource menus/user.]
+2025-08-21 21:32:41 [SpringApplicationShutdownHook] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-08-21 21:32:41 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-08-21 21:32:41 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-08-21 21:32:54 [restartedMain] INFO  c.a.AlertSystemBackendApplication - Starting AlertSystemBackendApplication using Java 17.0.11 with PID 16228 (D:\myCredit\side-project\n8n-system\alert-system-backend\target\classes started by kkwen in D:\myCredit\side-project\n8n-system\alert-system-backend)
+2025-08-21 21:32:54 [restartedMain] DEBUG c.a.AlertSystemBackendApplication - Running with Spring Boot v3.2.0, Spring v6.1.1
+2025-08-21 21:32:54 [restartedMain] INFO  c.a.AlertSystemBackendApplication - No active profile set, falling back to 1 default profile: "default"
+2025-08-21 21:32:54 [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-08-21 21:32:54 [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-08-21 21:32:54 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2025-08-21 21:32:54 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-08-21 21:32:54 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 75 ms. Found 6 JPA repository interfaces.
+2025-08-21 21:32:54 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2025-08-21 21:32:54 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2025-08-21 21:32:54 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.alertsystem.repository.ApiResourceRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-08-21 21:32:54 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.alertsystem.repository.LoginLogRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-08-21 21:32:54 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.alertsystem.repository.MenuRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-08-21 21:32:54 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.alertsystem.repository.RoleApiPermissionRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-08-21 21:32:54 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.alertsystem.repository.RoleRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-08-21 21:32:54 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.alertsystem.repository.UserRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-08-21 21:32:54 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 5 ms. Found 0 Redis repository interfaces.
+2025-08-21 21:32:55 [restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-08-21 21:32:55 [restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-08-21 21:32:55 [restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.16]
+2025-08-21 21:32:55 [restartedMain] INFO  o.a.c.c.C.[.[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2025-08-21 21:32:55 [restartedMain] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 840 ms
+2025-08-21 21:32:55 [restartedMain] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-08-21 21:32:55 [restartedMain] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.3.1.Final
+2025-08-21 21:32:55 [restartedMain] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2025-08-21 21:32:55 [restartedMain] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-08-21 21:32:55 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-08-21 21:32:55 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@1deb53d
+2025-08-21 21:32:55 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-08-21 21:32:55 [restartedMain] WARN  org.hibernate.orm.deprecation - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-08-21 21:32:55 [restartedMain] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-08-21 21:32:56 [restartedMain] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-08-21 21:32:56 [restartedMain] INFO  o.s.d.j.r.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-08-21 21:32:56 [restartedMain] DEBUG c.a.security.JwtAuthenticationFilter - Filter 'jwtAuthenticationFilter' configured for use
+2025-08-21 21:32:56 [restartedMain] DEBUG c.a.security.DynamicPermissionFilter - Filter 'dynamicPermissionFilter' configured for use
+2025-08-21 21:32:56 [restartedMain] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-08-21 21:32:57 [restartedMain] INFO  o.s.s.web.DefaultSecurityFilterChain - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@4982de11, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@6e110c32, org.springframework.security.web.context.SecurityContextHolderFilter@4e870e8b, org.springframework.security.web.header.HeaderWriterFilter@13eb80df, org.springframework.web.filter.CorsFilter@41294d3f, org.springframework.security.web.authentication.logout.LogoutFilter@3fcda168, com.alertsystem.security.JwtAuthenticationFilter@4af10257, com.alertsystem.security.DynamicPermissionFilter@607bc745, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@7546942, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@332fa660, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@a411312, org.springframework.security.web.session.SessionManagementFilter@6c43cf62, org.springframework.security.web.access.ExceptionTranslationFilter@5fccec42, org.springframework.security.web.access.intercept.AuthorizationFilter@5bcf8f7c]
+2025-08-21 21:32:57 [restartedMain] INFO  o.s.b.d.a.OptionalLiveReloadServer - LiveReload server is running on port 35729
+2025-08-21 21:32:57 [restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/api'
+2025-08-21 21:32:57 [restartedMain] INFO  c.a.AlertSystemBackendApplication - Started AlertSystemBackendApplication in 3.052 seconds (process running for 3.282)
+2025-08-21 21:34:14 [http-nio-8080-exec-3] INFO  o.a.c.c.C.[.[localhost].[/api] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-08-21 21:34:14 [http-nio-8080-exec-3] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-08-21 21:34:14 [http-nio-8080-exec-3] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2025-08-21 21:34:14 [http-nio-8080-exec-3] DEBUG o.s.security.web.FilterChainProxy - Securing POST /auth/login
+2025-08-21 21:34:14 [http-nio-8080-exec-3] DEBUG c.a.security.JwtAuthenticationFilter - Authorization header: null
+2025-08-21 21:34:14 [http-nio-8080-exec-3] DEBUG c.a.security.JwtAuthenticationFilter - No valid Bearer token found in Authorization header
+2025-08-21 21:34:14 [http-nio-8080-exec-3] DEBUG c.a.security.DynamicPermissionFilter - 動態權限檢查: POST /auth/login
+2025-08-21 21:34:14 [http-nio-8080-exec-3] DEBUG org.hibernate.SQL - 
+    /* <criteria> */ select
+        ar1_0.id,
+        ar1_0.api_description,
+        ar1_0.api_name,
+        ar1_0.api_path,
+        ar1_0.created_at,
+        ar1_0.created_by,
+        ar1_0.http_method,
+        ar1_0.is_enabled,
+        ar1_0.is_public,
+        ar1_0.module_name,
+        ar1_0.sort_order,
+        ar1_0.updated_at,
+        ar1_0.updated_by 
+    from
+        api_resources ar1_0 
+    where
+        ar1_0.is_public 
+        and ar1_0.is_enabled
+2025-08-21 21:34:14 [http-nio-8080-exec-3] DEBUG c.a.security.DynamicPermissionFilter - 公開API，允許訪問: POST /auth/login
+2025-08-21 21:34:14 [http-nio-8080-exec-3] DEBUG o.s.s.w.a.AnonymousAuthenticationFilter - Set SecurityContextHolder to anonymous SecurityContext
+2025-08-21 21:34:14 [http-nio-8080-exec-3] WARN  o.s.w.s.h.HandlerMappingIntrospector - Cache miss for REQUEST dispatch to '/api/auth/login' (previous null). Performing MatchableHandlerMapping lookup. This is logged once only at WARN level, and every time at TRACE.
+2025-08-21 21:34:14 [http-nio-8080-exec-3] DEBUG o.s.security.web.FilterChainProxy - Secured POST /auth/login
+2025-08-21 21:34:14 [http-nio-8080-exec-3] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        u 
+    FROM
+        User u 
+    JOIN
+        
+    FETCH
+        u.roles 
+    WHERE
+        u.username = :username */ select
+            u1_0.id,
+            u1_0.created_at,
+            u1_0.email,
+            u1_0.full_name,
+            u1_0.password_hash,
+            r1_0.user_id,
+            r1_1.id,
+            r1_1.created_at,
+            r1_1.description,
+            r1_1.name,
+            r1_1.updated_at,
+            u1_0.status,
+            u1_0.updated_at,
+            u1_0.username 
+        from
+            users u1_0 
+        join
+            (user_roles r1_0 
+        join
+            roles r1_1 
+                on r1_1.id=r1_0.role_id) 
+            on u1_0.id=r1_0.user_id 
+        where
+            u1_0.username=?
+2025-08-21 21:34:14 [http-nio-8080-exec-3] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        DISTINCT m.permission 
+    FROM
+        Menu m 
+    JOIN
+        m.roles r 
+    JOIN
+        r.users u 
+    WHERE
+        u.id = :userId 
+        AND m.permission IS NOT NULL 
+        AND m.permission <> '' */ select
+            distinct m1_0.permission 
+        from
+            menus m1_0 
+        join
+            (role_menus r1_0 
+        join
+            roles r1_1 
+                on r1_1.id=r1_0.role_id) 
+            on m1_0.id=r1_0.menu_id 
+        join
+            user_roles u1_0 
+                on r1_1.id=u1_0.role_id 
+        where
+            u1_0.user_id=? 
+            and m1_0.permission is not null 
+            and m1_0.permission!=''
+2025-08-21 21:34:14 [http-nio-8080-exec-3] DEBUG o.s.s.a.d.DaoAuthenticationProvider - Authenticated user
+2025-08-21 21:34:14 [http-nio-8080-exec-3] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        u 
+    FROM
+        User u 
+    JOIN
+        
+    FETCH
+        u.roles 
+    WHERE
+        u.username = :username */ select
+            u1_0.id,
+            u1_0.created_at,
+            u1_0.email,
+            u1_0.full_name,
+            u1_0.password_hash,
+            r1_0.user_id,
+            r1_1.id,
+            r1_1.created_at,
+            r1_1.description,
+            r1_1.name,
+            r1_1.updated_at,
+            u1_0.status,
+            u1_0.updated_at,
+            u1_0.username 
+        from
+            users u1_0 
+        join
+            (user_roles r1_0 
+        join
+            roles r1_1 
+                on r1_1.id=r1_0.role_id) 
+            on u1_0.id=r1_0.user_id 
+        where
+            u1_0.username=?
+2025-08-21 21:34:15 [http-nio-8080-exec-3] DEBUG org.hibernate.SQL - 
+    /* insert for
+        com.alertsystem.entity.LoginLog */insert 
+    into
+        login_logs (ip_address, login_time, status, user_id, user_agent) 
+    values
+        (?, ?, ?, ?, ?)
+2025-08-21 21:34:43 [http-nio-8080-exec-5] DEBUG o.s.security.web.FilterChainProxy - Securing POST /auth/login
+2025-08-21 21:34:43 [http-nio-8080-exec-5] DEBUG c.a.security.JwtAuthenticationFilter - Authorization header: null
+2025-08-21 21:34:43 [http-nio-8080-exec-5] DEBUG c.a.security.JwtAuthenticationFilter - No valid Bearer token found in Authorization header
+2025-08-21 21:34:43 [http-nio-8080-exec-5] DEBUG c.a.security.DynamicPermissionFilter - 動態權限檢查: POST /auth/login
+2025-08-21 21:34:43 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL - 
+    /* <criteria> */ select
+        ar1_0.id,
+        ar1_0.api_description,
+        ar1_0.api_name,
+        ar1_0.api_path,
+        ar1_0.created_at,
+        ar1_0.created_by,
+        ar1_0.http_method,
+        ar1_0.is_enabled,
+        ar1_0.is_public,
+        ar1_0.module_name,
+        ar1_0.sort_order,
+        ar1_0.updated_at,
+        ar1_0.updated_by 
+    from
+        api_resources ar1_0 
+    where
+        ar1_0.is_public 
+        and ar1_0.is_enabled
+2025-08-21 21:34:43 [http-nio-8080-exec-5] DEBUG c.a.security.DynamicPermissionFilter - 公開API，允許訪問: POST /auth/login
+2025-08-21 21:34:43 [http-nio-8080-exec-5] DEBUG o.s.s.w.a.AnonymousAuthenticationFilter - Set SecurityContextHolder to anonymous SecurityContext
+2025-08-21 21:34:43 [http-nio-8080-exec-5] DEBUG o.s.security.web.FilterChainProxy - Secured POST /auth/login
+2025-08-21 21:34:43 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        u 
+    FROM
+        User u 
+    JOIN
+        
+    FETCH
+        u.roles 
+    WHERE
+        u.username = :username */ select
+            u1_0.id,
+            u1_0.created_at,
+            u1_0.email,
+            u1_0.full_name,
+            u1_0.password_hash,
+            r1_0.user_id,
+            r1_1.id,
+            r1_1.created_at,
+            r1_1.description,
+            r1_1.name,
+            r1_1.updated_at,
+            u1_0.status,
+            u1_0.updated_at,
+            u1_0.username 
+        from
+            users u1_0 
+        join
+            (user_roles r1_0 
+        join
+            roles r1_1 
+                on r1_1.id=r1_0.role_id) 
+            on u1_0.id=r1_0.user_id 
+        where
+            u1_0.username=?
+2025-08-21 21:34:43 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        DISTINCT m.permission 
+    FROM
+        Menu m 
+    JOIN
+        m.roles r 
+    JOIN
+        r.users u 
+    WHERE
+        u.id = :userId 
+        AND m.permission IS NOT NULL 
+        AND m.permission <> '' */ select
+            distinct m1_0.permission 
+        from
+            menus m1_0 
+        join
+            (role_menus r1_0 
+        join
+            roles r1_1 
+                on r1_1.id=r1_0.role_id) 
+            on m1_0.id=r1_0.menu_id 
+        join
+            user_roles u1_0 
+                on r1_1.id=u1_0.role_id 
+        where
+            u1_0.user_id=? 
+            and m1_0.permission is not null 
+            and m1_0.permission!=''
+2025-08-21 21:34:43 [http-nio-8080-exec-5] DEBUG o.s.s.a.d.DaoAuthenticationProvider - Authenticated user
+2025-08-21 21:34:43 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        u 
+    FROM
+        User u 
+    JOIN
+        
+    FETCH
+        u.roles 
+    WHERE
+        u.username = :username */ select
+            u1_0.id,
+            u1_0.created_at,
+            u1_0.email,
+            u1_0.full_name,
+            u1_0.password_hash,
+            r1_0.user_id,
+            r1_1.id,
+            r1_1.created_at,
+            r1_1.description,
+            r1_1.name,
+            r1_1.updated_at,
+            u1_0.status,
+            u1_0.updated_at,
+            u1_0.username 
+        from
+            users u1_0 
+        join
+            (user_roles r1_0 
+        join
+            roles r1_1 
+                on r1_1.id=r1_0.role_id) 
+            on u1_0.id=r1_0.user_id 
+        where
+            u1_0.username=?
+2025-08-21 21:34:43 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL - 
+    /* insert for
+        com.alertsystem.entity.LoginLog */insert 
+    into
+        login_logs (ip_address, login_time, status, user_id, user_agent) 
+    values
+        (?, ?, ?, ?, ?)
+2025-08-21 21:35:18 [http-nio-8080-exec-7] DEBUG o.s.security.web.FilterChainProxy - Securing GET /menus/user
+2025-08-21 21:35:18 [http-nio-8080-exec-7] DEBUG c.a.security.JwtAuthenticationFilter - Authorization header: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImlhdCI6MTc1NTc4MzI4MywiZXhwIjoxNzU1ODY5NjgzfQ.QfgU_EXc3KK4lZhfiXjig0slcmHRvVuPIY0fuzVMPx6P0ZGaIQjAbkuH3x5gnXuMGW7sr-7Eiu2x6dOFJjNEug
+2025-08-21 21:35:18 [http-nio-8080-exec-7] DEBUG c.a.security.JwtAuthenticationFilter - Extracted JWT: eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImlhdCI6MTc1NTc4MzI4MywiZXhwIjoxNzU1ODY5NjgzfQ.QfgU_EXc3KK4lZhfiXjig0slcmHRvVuPIY0fuzVMPx6P0ZGaIQjAbkuH3x5gnXuMGW7sr-7Eiu2x6dOFJjNEug
+2025-08-21 21:35:18 [http-nio-8080-exec-7] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        u 
+    FROM
+        User u 
+    JOIN
+        
+    FETCH
+        u.roles 
+    WHERE
+        u.username = :username */ select
+            u1_0.id,
+            u1_0.created_at,
+            u1_0.email,
+            u1_0.full_name,
+            u1_0.password_hash,
+            r1_0.user_id,
+            r1_1.id,
+            r1_1.created_at,
+            r1_1.description,
+            r1_1.name,
+            r1_1.updated_at,
+            u1_0.status,
+            u1_0.updated_at,
+            u1_0.username 
+        from
+            users u1_0 
+        join
+            (user_roles r1_0 
+        join
+            roles r1_1 
+                on r1_1.id=r1_0.role_id) 
+            on u1_0.id=r1_0.user_id 
+        where
+            u1_0.username=?
+2025-08-21 21:35:18 [http-nio-8080-exec-7] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        DISTINCT m.permission 
+    FROM
+        Menu m 
+    JOIN
+        m.roles r 
+    JOIN
+        r.users u 
+    WHERE
+        u.id = :userId 
+        AND m.permission IS NOT NULL 
+        AND m.permission <> '' */ select
+            distinct m1_0.permission 
+        from
+            menus m1_0 
+        join
+            (role_menus r1_0 
+        join
+            roles r1_1 
+                on r1_1.id=r1_0.role_id) 
+            on m1_0.id=r1_0.menu_id 
+        join
+            user_roles u1_0 
+                on r1_1.id=u1_0.role_id 
+        where
+            u1_0.user_id=? 
+            and m1_0.permission is not null 
+            and m1_0.permission!=''
+2025-08-21 21:35:18 [http-nio-8080-exec-7] DEBUG c.a.security.DynamicPermissionFilter - 動態權限檢查: GET /menus/user
+2025-08-21 21:35:18 [http-nio-8080-exec-7] DEBUG org.hibernate.SQL - 
+    /* <criteria> */ select
+        ar1_0.id,
+        ar1_0.api_description,
+        ar1_0.api_name,
+        ar1_0.api_path,
+        ar1_0.created_at,
+        ar1_0.created_by,
+        ar1_0.http_method,
+        ar1_0.is_enabled,
+        ar1_0.is_public,
+        ar1_0.module_name,
+        ar1_0.sort_order,
+        ar1_0.updated_at,
+        ar1_0.updated_by 
+    from
+        api_resources ar1_0 
+    where
+        ar1_0.is_public 
+        and ar1_0.is_enabled
+2025-08-21 21:35:18 [http-nio-8080-exec-7] DEBUG c.a.service.DynamicPermissionService - 檢查權限: GET /menus/user
+2025-08-21 21:35:18 [http-nio-8080-exec-7] DEBUG org.hibernate.SQL - 
+    /* <criteria> */ select
+        ar1_0.id,
+        ar1_0.api_description,
+        ar1_0.api_name,
+        ar1_0.api_path,
+        ar1_0.created_at,
+        ar1_0.created_by,
+        ar1_0.http_method,
+        ar1_0.is_enabled,
+        ar1_0.is_public,
+        ar1_0.module_name,
+        ar1_0.sort_order,
+        ar1_0.updated_at,
+        ar1_0.updated_by 
+    from
+        api_resources ar1_0 
+    where
+        ar1_0.is_public 
+        and ar1_0.is_enabled
+2025-08-21 21:35:18 [http-nio-8080-exec-7] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        DISTINCT ar 
+    FROM
+        ApiResource ar 
+    JOIN
+        RoleApiPermission rap 
+            ON ar.id = rap.apiResourceId 
+    JOIN
+        User u 
+            ON u.id = :userId 
+    JOIN
+        u.roles r 
+            ON r.id = rap.roleId 
+    WHERE
+        ar.isEnabled = true 
+    ORDER BY
+        ar.sortOrder */ select
+            distinct ar1_0.id,
+            ar1_0.api_description,
+            ar1_0.api_name,
+            ar1_0.api_path,
+            ar1_0.created_at,
+            ar1_0.created_by,
+            ar1_0.http_method,
+            ar1_0.is_enabled,
+            ar1_0.is_public,
+            ar1_0.module_name,
+            ar1_0.sort_order,
+            ar1_0.updated_at,
+            ar1_0.updated_by 
+        from
+            api_resources ar1_0 
+        join
+            role_api_permissions rap1_0 
+                on ar1_0.id=rap1_0.api_resource_id 
+        join
+            users u1_0 
+                on u1_0.id=? 
+        join
+            user_roles r1_0 
+                on u1_0.id=r1_0.user_id 
+                and r1_0.role_id=rap1_0.role_id 
+        where
+            ar1_0.is_enabled=true 
+        order by
+            ar1_0.sort_order
+2025-08-21 21:35:18 [http-nio-8080-exec-7] DEBUG c.a.service.DynamicPermissionService - 用戶 5 有權限訪問: GET /menus/user
+2025-08-21 21:35:18 [http-nio-8080-exec-7] DEBUG c.a.security.DynamicPermissionFilter - 權限檢查通過: GET /menus/user
+2025-08-21 21:35:18 [http-nio-8080-exec-7] DEBUG o.s.security.web.FilterChainProxy - Secured GET /menus/user
+2025-08-21 21:35:18 [http-nio-8080-exec-7] ERROR c.a.exception.GlobalExceptionHandler - Unexpected exception occurred: 
+org.springframework.web.servlet.resource.NoResourceFoundException: No static resource menus/user.
+	at org.springframework.web.servlet.resource.ResourceHttpRequestHandler.handleRequest(ResourceHttpRequestHandler.java:585)
+	at org.springframework.web.servlet.mvc.HttpRequestHandlerAdapter.handle(HttpRequestHandlerAdapter.java:52)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:205)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:110)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:110)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.springframework.security.web.FilterChainProxy.lambda$doFilterInternal$3(FilterChainProxy.java:231)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:365)
+	at org.springframework.security.web.access.intercept.AuthorizationFilter.doFilter(AuthorizationFilter.java:100)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:126)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:120)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:131)
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:85)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.authentication.AnonymousAuthenticationFilter.doFilter(AnonymousAuthenticationFilter.java:100)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter.doFilter(SecurityContextHolderAwareRequestFilter.java:179)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.savedrequest.RequestCacheAwareFilter.doFilter(RequestCacheAwareFilter.java:63)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at com.alertsystem.security.DynamicPermissionFilter.doFilterInternal(DynamicPermissionFilter.java:74)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at com.alertsystem.security.JwtAuthenticationFilter.doFilterInternal(JwtAuthenticationFilter.java:60)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:107)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:93)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.web.filter.CorsFilter.doFilterInternal(CorsFilter.java:91)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.header.HeaderWriterFilter.doHeadersAfter(HeaderWriterFilter.java:90)
+	at org.springframework.security.web.header.HeaderWriterFilter.doFilterInternal(HeaderWriterFilter.java:75)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:82)
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:69)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter.doFilterInternal(WebAsyncManagerIntegrationFilter.java:62)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.session.DisableEncodeUrlFilter.doFilterInternal(DisableEncodeUrlFilter.java:42)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.FilterChainProxy.doFilterInternal(FilterChainProxy.java:233)
+	at org.springframework.security.web.FilterChainProxy.doFilter(FilterChainProxy.java:191)
+	at org.springframework.web.filter.DelegatingFilterProxy.invokeDelegate(DelegatingFilterProxy.java:352)
+	at org.springframework.web.filter.DelegatingFilterProxy.doFilter(DelegatingFilterProxy.java:268)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:340)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:391)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1744)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+2025-08-21 21:35:18 [http-nio-8080-exec-7] WARN  o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.web.servlet.resource.NoResourceFoundException: No static resource menus/user.]
