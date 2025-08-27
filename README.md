@@ -1,5 +1,5 @@
 
-# Side Project Workspace / 側專案工作區
+# Side Project Workspace / 專案工作區
 
 This directory contains multiple sub-projects. Each project folder has its own detailed introduction. Below is a brief description of each project:
 
